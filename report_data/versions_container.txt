@@ -1,0 +1,25 @@
+== OS (container) ==
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+arch: x86_64
+== Python ==
+Python 3.10.12
+== ROS 2 ==
+ROS_DISTRO=humble
+Version: 0.10.0-1jammy.20261110.134139
+== Gazebo ==
+gz-harmonic 1.0.0-1~jammy
+libgz-sim8:amd64 8.16.0-1~jammy
+libgz-sim8-dev:amd64 8.16.0-1~jammy
+libgz-sim8-plugins:amd64 8.16.0-1~jammy
+== ArduPilot ==
+ArduPilot-4.6.0-beta1-10341-ge14e58d0f3
+[exec -7] AP: ArduCopter V4.8.0-dev (e14e58d0)
+== ardupilot_gz ==
+8df4dc1
+== ardupilot_gazebo ==
+cc0290d
+== MAVProxy ==
+Version: 1.8.75

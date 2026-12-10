@@ -1,0 +1,6 @@
+== Ubuntu (WSL) ==
+Ubuntu 22.04.5 LTS
+x86_64
+6.18.58.1-microsoft-standard-WSL2
+== Docker ==
+Docker version 29.10.1, build c48360f

@@ -1,0 +1,9 @@
+[INFO] [1796935461.522679091] [flight_test]: Start position: x0=0.003 y0=0.010
+[INFO] [1796935461.523654631] [flight_test]: Target position: x=-6.397 y=-0.790 (dx=6.4, dy=0.8)
+[INFO] [1796935461.524822325] [flight_test]: Route has 9 waypoints (walls bypass)
+[INFO] [1796935534.327137608] [flight_test]: Actual position before landing: x=-6.216 y=-0.838 z=2.196
+[INFO] [1796935534.337804342] [flight_test]: Target: x=-6.397 y=-0.790
+[INFO] [1796935534.338877643] [flight_test]: Positioning error: 0.188 m
+[INFO] [1796935549.923170276] [flight_test]: Landing completed
+[INFO] [1796935549.928834351] [flight_test]: Final Gazebo altitude: 0.19 m
+[INFO] [1796935549.929853297] [flight_test]: Flight test completed successfully

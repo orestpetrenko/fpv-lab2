@@ -1,0 +1,32 @@
+./fpv_lab2/__init__.py
+./fpv_lab2/flight_state.py
+./fpv_lab2/flight_test_node.py
+./fpv_lab2/handlers/__init__.py
+./fpv_lab2/handlers/arming.py
+./fpv_lab2/handlers/handler.py
+./fpv_lab2/handlers/hovering.py
+./fpv_lab2/handlers/landing.py
+./fpv_lab2/handlers/navigating.py
+./fpv_lab2/handlers/prearm_check.py
+./fpv_lab2/handlers/setting_guided.py
+./fpv_lab2/handlers/taking_off.py
+./fpv_lab2/handlers/waiting_for_landing.py
+./fpv_lab2/handlers/waiting_for_system.py
+./fpv_lab2/main.py
+---
+    0 fpv_lab2/__init__.py
+   15 fpv_lab2/flight_state.py
+  128 fpv_lab2/flight_test_node.py
+   28 fpv_lab2/main.py
+   23 fpv_lab2/handlers/__init__.py
+   39 fpv_lab2/handlers/arming.py
+   11 fpv_lab2/handlers/handler.py
+   48 fpv_lab2/handlers/hovering.py
+   35 fpv_lab2/handlers/landing.py
+  153 fpv_lab2/handlers/navigating.py
+   38 fpv_lab2/handlers/prearm_check.py
+   35 fpv_lab2/handlers/setting_guided.py
+   46 fpv_lab2/handlers/taking_off.py
+   23 fpv_lab2/handlers/waiting_for_landing.py
+   19 fpv_lab2/handlers/waiting_for_system.py
+  641 total

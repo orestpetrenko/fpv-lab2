@@ -1,0 +1,12 @@
+# Артефакти збирання colcon
+build/
+install/
+log/
+
+# Службові логи та кеш
+/*.log
+report_data/sim.log
+__pycache__/
+*.pyc
+*.parm
+*Zone.Identifier

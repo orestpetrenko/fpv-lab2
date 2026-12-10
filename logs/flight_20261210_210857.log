@@ -1,0 +1,81 @@
+[INFO] [1796936940.208542117] [flight_test]: Flight test node started
+[INFO] [1796936940.211170333] [flight_test]: Waiting for ArduPilot and ROS services...
+[INFO] [1796936943.108397690] [flight_test]: ArduPilot and all services are available
+[INFO] [1796936943.305247262] [flight_test]: Running pre-arm check
+[INFO] [1796936943.315441174] [flight_test]: Pre-arm check passed: Vehicle is Armable
+[INFO] [1796936943.502212929] [flight_test]: Requesting flight mode 4
+[INFO] [1796936943.511056653] [flight_test]: GUIDED mode enabled
+[INFO] [1796936943.701587235] [flight_test]: Requesting motor arming
+[INFO] [1796936943.726484892] [flight_test]: Motors armed
+[INFO] [1796936943.907992205] [flight_test]: Requesting takeoff to 2.0 m
+[INFO] [1796936943.912627239] [flight_test]: Takeoff command accepted
+[INFO] [1796936943.913107426] [flight_test]: Hovering for 10.0 seconds
+[INFO] [1796936944.102921335] [flight_test]: Climbing, altitude 0.00 m
+[INFO] [1796936947.308347981] [flight_test]: Climbing, altitude 0.00 m
+[INFO] [1796936950.308704657] [flight_test]: Climbing, altitude 0.00 m
+[INFO] [1796936953.503013831] [flight_test]: Climbing, altitude 0.00 m
+[INFO] [1796936956.700244666] [flight_test]: Climbing, altitude 0.00 m
+[INFO] [1796936959.709379323] [flight_test]: Climbing, altitude 0.21 m
+[INFO] [1796936962.899835399] [flight_test]: Climbing, altitude 1.32 m
+[INFO] [1796936964.301001346] [flight_test]: Takeoff altitude reached: 1.86 m
+[INFO] [1796936974.301219048] [flight_test]: Hover completed, starting flight to the target
+[INFO] [1796936974.508368423] [flight_test]: Start position: x0=0.001 y0=0.002
+[INFO] [1796936974.509233208] [flight_test]: Target position: x=-6.399 y=-0.798 (dx=6.4, dy=0.8)
+[INFO] [1796936974.510100595] [flight_test]: Route has 9 waypoints (walls bypass)
+[INFO] [1796936974.512754470] [flight_test]: Waypoint 1/9: x=0.00 y=0.00 alt=2.00, distance 1.60 m, speed 0.96 m/s
+[INFO] [1796936976.507932990] [flight_test]: Waypoint 1/9: x=0.14 y=0.00 alt=1.99, distance 1.46 m, speed 0.88 m/s
+[INFO] [1796936978.702111499] [flight_test]: Waypoint 1/9: x=0.88 y=0.01 alt=2.00, distance 0.72 m, speed 0.50 m/s
+[INFO] [1796936980.105598685] [flight_test]: Waypoint 1/9 reached: x=1.21 y=0.00
+[INFO] [1796936980.910074264] [flight_test]: Waypoint 2/9: x=1.33 y=0.00 alt=2.00, distance 4.81 m, speed 1.00 m/s
+[INFO] [1796936983.107644705] [flight_test]: Waypoint 2/9: x=1.51 y=0.30 alt=2.00, distance 4.50 m, speed 1.00 m/s
+[INFO] [1796936985.300685366] [flight_test]: Waypoint 2/9: x=1.52 y=1.33 alt=2.00, distance 3.47 m, speed 1.00 m/s
+[INFO] [1796936987.302754905] [flight_test]: Waypoint 2/9: x=1.57 y=2.10 alt=2.00, distance 2.70 m, speed 1.00 m/s
+[INFO] [1796936989.510548629] [flight_test]: Waypoint 2/9: x=1.61 y=2.79 alt=2.00, distance 2.01 m, speed 1.00 m/s
+[INFO] [1796936991.505339465] [flight_test]: Waypoint 2/9: x=1.61 y=3.64 alt=2.00, distance 1.16 m, speed 0.69 m/s
+[INFO] [1796936993.701402495] [flight_test]: Waypoint 2/9: x=1.60 y=4.29 alt=2.00, distance 0.51 m, speed 0.50 m/s
+[INFO] [1796936994.503685145] [flight_test]: Waypoint 2/9 reached: x=1.59 y=4.42
+[INFO] [1796936995.904444503] [flight_test]: Waypoint 3/9: x=1.58 y=4.65 alt=2.00, distance 1.59 m, speed 0.95 m/s
+[INFO] [1796936997.909082040] [flight_test]: Waypoint 3/9: x=1.04 y=4.84 alt=2.00, distance 1.04 m, speed 0.62 m/s
+[INFO] [1796937000.103915486] [flight_test]: Waypoint 3/9: x=0.41 y=4.83 alt=2.00, distance 0.41 m, speed 0.50 m/s
+[INFO] [1796937000.300619039] [flight_test]: Waypoint 3/9 reached: x=0.39 y=4.83
+[INFO] [1796937002.300914068] [flight_test]: Waypoint 4/9: x=0.15 y=4.86 alt=2.00, distance 2.95 m, speed 1.00 m/s
+[INFO] [1796937004.312416614] [flight_test]: Waypoint 4/9: x=0.07 y=5.50 alt=2.00, distance 2.30 m, speed 1.00 m/s
+[INFO] [1796937006.501099743] [flight_test]: Waypoint 4/9: x=0.03 y=6.53 alt=2.00, distance 1.28 m, speed 0.77 m/s
+[INFO] [1796937008.505795674] [flight_test]: Waypoint 4/9: x=-0.01 y=6.96 alt=2.00, distance 0.84 m, speed 0.51 m/s
+[INFO] [1796937010.704130399] [flight_test]: Waypoint 4/9: x=-0.03 y=7.40 alt=2.00, distance 0.41 m, speed 0.50 m/s
+[INFO] [1796937010.902917495] [flight_test]: Waypoint 4/9 reached: x=-0.03 y=7.42
+[INFO] [1796937012.903826291] [flight_test]: Waypoint 5/9: x=-0.16 y=7.78 alt=2.00, distance 2.34 m, speed 1.00 m/s
+[INFO] [1796937015.103911576] [flight_test]: Waypoint 5/9: x=-0.90 y=7.85 alt=2.00, distance 1.60 m, speed 0.96 m/s
+[INFO] [1796937017.301778779] [flight_test]: Waypoint 5/9: x=-1.70 y=7.85 alt=2.00, distance 0.80 m, speed 0.50 m/s
+[INFO] [1796937019.301083302] [flight_test]: Waypoint 5/9 reached: x=-2.14 y=7.84
+[INFO] [1796937019.502284333] [flight_test]: Waypoint 6/9: x=-2.18 y=7.84 alt=2.00, distance 2.36 m, speed 1.00 m/s
+[INFO] [1796937021.705889099] [flight_test]: Waypoint 6/9: x=-2.48 y=7.61 alt=2.00, distance 2.11 m, speed 1.00 m/s
+[INFO] [1796937023.706137404] [flight_test]: Waypoint 6/9: x=-2.53 y=6.83 alt=2.00, distance 1.32 m, speed 0.79 m/s
+[INFO] [1796937025.907095282] [flight_test]: Waypoint 6/9: x=-2.55 y=6.04 alt=2.00, distance 0.54 m, speed 0.50 m/s
+[INFO] [1796937026.704692749] [flight_test]: Waypoint 6/9 reached: x=-2.55 y=5.89
+[INFO] [1796937028.103556822] [flight_test]: Waypoint 7/9: x=-2.54 y=5.70 alt=2.00, distance 2.96 m, speed 1.00 m/s
+[INFO] [1796937030.304559939] [flight_test]: Waypoint 7/9: x=-3.17 y=5.54 alt=2.00, distance 2.32 m, speed 1.00 m/s
+[INFO] [1796937032.500877027] [flight_test]: Waypoint 7/9: x=-4.14 y=5.50 alt=2.00, distance 1.36 m, speed 0.82 m/s
+[INFO] [1796937034.503676200] [flight_test]: Waypoint 7/9: x=-4.72 y=5.46 alt=2.00, distance 0.78 m, speed 0.50 m/s
+[INFO] [1796937036.503854979] [flight_test]: Waypoint 7/9 reached: x=-5.10 y=5.46
+[INFO] [1796937036.711023058] [flight_test]: Waypoint 8/9: x=-5.15 y=5.47 alt=2.00, distance 6.27 m, speed 1.00 m/s
+[INFO] [1796937038.906572818] [flight_test]: Waypoint 8/9: x=-5.48 y=5.19 alt=2.00, distance 5.99 m, speed 1.00 m/s
+[INFO] [1796937040.906464673] [flight_test]: Waypoint 8/9: x=-5.51 y=4.38 alt=2.00, distance 5.18 m, speed 1.00 m/s
+[INFO] [1796937042.906726690] [flight_test]: Waypoint 8/9: x=-5.53 y=3.61 alt=2.00, distance 4.40 m, speed 1.00 m/s
+[INFO] [1796937045.103404818] [flight_test]: Waypoint 8/9: x=-5.55 y=2.71 alt=2.00, distance 3.51 m, speed 1.00 m/s
+[INFO] [1796937047.300699511] [flight_test]: Waypoint 8/9: x=-5.53 y=1.80 alt=2.00, distance 2.59 m, speed 1.00 m/s
+[INFO] [1796937049.305195259] [flight_test]: Waypoint 8/9: x=-5.51 y=1.07 alt=2.00, distance 1.87 m, speed 1.00 m/s
+[INFO] [1796937051.500172429] [flight_test]: Waypoint 8/9: x=-5.51 y=0.10 alt=2.00, distance 0.90 m, speed 0.54 m/s
+[INFO] [1796937053.503936780] [flight_test]: Waypoint 8/9 reached: x=-5.50 y=-0.40
+[INFO] [1796937053.705076711] [flight_test]: Waypoint 9/9: x=-5.50 y=-0.43 alt=2.00, distance 0.97 m, speed 0.58 m/s
+[INFO] [1796937055.900863613] [flight_test]: Waypoint 9/9: x=-5.60 y=-0.72 alt=2.00, distance 0.80 m, speed 0.48 m/s
+[INFO] [1796937058.108261457] [flight_test]: Waypoint 9/9: x=-6.05 y=-0.80 alt=2.00, distance 0.35 m, speed 0.21 m/s
+[INFO] [1796937059.100735020] [flight_test]: Target tolerance reached, stopping horizontal motion
+[INFO] [1796937061.109291467] [flight_test]: Actual position before landing: x=-6.235 y=-0.836 z=2.196
+[INFO] [1796937061.114460945] [flight_test]: Target: x=-6.399 y=-0.798
+[INFO] [1796937061.119209665] [flight_test]: Positioning error: 0.168 m
+[INFO] [1796937061.303470954] [flight_test]: Requesting flight mode 9
+[INFO] [1796937061.322228559] [flight_test]: LAND mode enabled
+[INFO] [1796937079.704740750] [flight_test]: Landing completed
+[INFO] [1796937079.707377456] [flight_test]: Final Gazebo altitude: 0.19 m
+[INFO] [1796937079.711031210] [flight_test]: Flight test completed successfully
